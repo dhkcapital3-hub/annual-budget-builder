@@ -1,0 +1,7 @@
+line,prior_annual,growth_pct,kind,seasonality
+Subscription revenue,1200000,25,revenue,back_loaded
+Services revenue,300000,10,revenue,even
+Payroll,900000,15,expense,even
+Software,120000,20,expense,even
+Marketing,180000,0,expense,front_loaded
+Rent,96000,3,expense,even
