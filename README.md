@@ -1,5 +1,9 @@
 # Annual Budget Builder
 
+[![Tests](https://github.com/dhkcapital3-hub/annual-budget-builder/actions/workflows/tests.yml/badge.svg)](https://github.com/dhkcapital3-hub/annual-budget-builder/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](pyproject.toml)
+
 Small, auditable annual budgets for startups and fractional CFOs.
 
 No API keys. No network calls. No black box. Every number can be
@@ -7,6 +11,12 @@ traced back to its inputs, and every draft summary is marked
 for human review before it goes to a board or investor.
 
 Built by Diana Kwon.
+
+## Who it's for
+
+The founder or fractional CFO who has to defend next year's budget
+line by line — growth per line, a year phased honestly across the
+months, and the flags a CFO would ask about first.
 
 ## What it does
 
@@ -24,6 +34,14 @@ Built by Diana Kwon.
 - **Draft budget summary** — deterministic first-draft text with the
   exact numbers filled in. It never invents a cause.
 
+## Install
+
+```bash
+git clone https://github.com/dhkcapital3-hub/annual-budget-builder.git
+cd annual-budget-builder
+pip install -e ".[dev]"
+```
+
 ## Quick start
 
 ```bash
@@ -35,6 +53,10 @@ Or with your own CSV (`line,prior_annual,growth_pct,kind,seasonality`):
 ```bash
 python -m annual_budget_builder.cli --csv examples/sample_budget_inputs.csv
 ```
+
+The example year: $1,830,000 revenue, $1,457,880 expenses,
+$372,120 net (20.3% margin), up from $204,000 net last year —
+with net negative in Jan and Feb, flagged upfront.
 
 In Python:
 
@@ -57,6 +79,14 @@ print(draft_budget_commentary(budget))
 ```bash
 python -m pytest tests -q
 ```
+
+Tests also run automatically on every push via GitHub Actions.
+
+## Companion tool
+
+[ai-cfo-toolkit](https://github.com/dhkcapital3-hub/ai-cfo-toolkit)
+— the monthly close: budget vs actual variance, bear/base/bull
+forecasts, cash runway, and a one-page monthly CFO pack.
 
 ## Status
 
