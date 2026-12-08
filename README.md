@@ -37,7 +37,7 @@ months, and the flags a CFO would ask about first.
 ## Install
 
 ```bash
-pip install annual-budget-builder
+pip install git+https://github.com/dhkcapital3-hub/annual-budget-builder.git
 ```
 
 Or from source:
