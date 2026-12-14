@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](pyproject.toml)
 
-Small, auditable annual budgets for small businesses.
+Small, auditable annual budgets for finance teams.
 
 No API keys. No network calls. No black box. Every number can be
 traced back to its inputs, and every draft summary is marked
@@ -14,7 +14,7 @@ Built by Diana Kwon.
 
 ## Who it's for
 
-The founder or fractional CFO who has to defend next year's budget
+The CFO or FP&A lead who has to defend next year's budget
 line by line — growth per line, a year phased honestly across the
 months, and the flags a CFO would ask about first.
 
